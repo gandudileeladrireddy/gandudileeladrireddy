@@ -30,11 +30,11 @@
 [![GitHub Streak](https://streak-stats.demolab.com?user=gandudileeladrireddy)](https://git.io/streak-stats)
 <!--[![GitHub Streak](https://streak-stats.demolab.com?user=gandudileeladrireddy)](https://git.io/streak-stats)-->
 <!-- Copy-paste in your Readme.md file -->
-
+<!-- 
 <a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats? target="_blank" style="display: block" align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=196756273&image_size=auto&color_scheme=dark" width="771" height="auto">
-    <img alt="Dashboard stats of @gandudileeladrireddy" src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=196756273&image_size=auto&color_scheme=light" width="771" height="auto">
+    <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=196756&image_size=auto&color_scheme=dark" width="771" height="auto">
+    <img alt="Dashboard stats of @gandudileeladrireddy" src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=196756273&image_size=auto&color_scheme=light" width="771" height="auto"> -->
   </picture>
 </a>
 
