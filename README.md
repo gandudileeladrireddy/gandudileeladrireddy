@@ -27,8 +27,7 @@
 <!--![](https://github-readme-stats.vercel.app/api?username=gandudileeladrireddy&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>-->
 <!--[![](https://nirzak-streak-stats.vercel.app?user=gandudileeladrireddy&theme=dark)](https://git.io/streak-stats)<br/>-->
 <!--[![GitHub Streak](https://streak-stats.demolab.com?user=gandudileeladrireddy(https://git.io/streak-stats)-->
-<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=gandudileeladrireddy" alt="GitHub Streak" /></a><!--[![GitHub Streak](https://streak-stats.demolab.com?user=gandudileeladrireddy)](https://git.io/streak-stats)-->
-<!-- Copy-paste in your Readme.md file -->
+[![GitHub Streak](https://streak-stats.demolab.com?user=gandudileeladrireddy)](https://git.io/streak-stats)<!-- Copy-paste in your Readme.md file -->
 <!-- 
 <a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats? target="_blank" style="display: block" align="center">
   <picture>
